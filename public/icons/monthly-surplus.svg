@@ -1,0 +1,19 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_244_14011)">
+<path d="M2 11.5008C2 5.16429 7.1635 0.000793457 13.5 0.000793457C19.848 0.000793457 25 5.16429 25 11.5008C25 17.8373 19.848 23.0008 13.5 23.0008C11.775 23.0008 5.14286 22.2857 2.85714 16C2.28572 14.5714 2 13.0418 2 11.5008Z" fill="#4E85B8"/>
+<path d="M11 8.00079H17H11Z" stroke="white" stroke-width="0.857143" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.15 8.20105C13.51 8.33105 13.84 8.53105 14.12 8.78105C14.4 9.03105 14.62 9.32105 14.77 9.65105C14.92 9.97105 15 10.3211 15 10.6711C15 11.0211 14.92 11.3711 14.77 11.6911C14.62 12.0111 14.4 12.311 14.12 12.561C13.84 12.811 13.51 13.0011 13.15 13.1411C12.79 13.2711 12.4 13.3411 12 13.3411H11L14 16.0111" stroke="white" stroke-width="0.857143" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 10.661H17H11Z" stroke="white" stroke-width="0.857143" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18.19 39.0299L6.19038 33.106L27.2091 23.6054L39.1992 29.0639L18.19 39.0299Z" fill="white" stroke="black" stroke-width="0.571429"/>
+<path d="M18.19 36.4139L6.19038 30.4899L27.2091 20.9894L39.1992 26.4479L18.19 36.4139Z" fill="white" stroke="black" stroke-width="0.571429"/>
+<path d="M18.19 33.7971L6.19038 27.8732L27.2091 18.3726L39.1992 23.8312L18.19 33.7971Z" fill="white" stroke="black" stroke-width="0.571429"/>
+<path d="M17.8185 30.808L5.81892 24.8841L26.8376 15.3835L38.8277 20.842L17.8185 30.808Z" fill="white" stroke="black" stroke-width="0.571429"/>
+<path d="M27.9899 17.4467L33.399 19.8891V21.3393L18.7194 28.142H16.8502L11.4371 25.5219V24.0649L25.5699 17.4467H27.9899Z" fill="white" stroke="black" stroke-width="0.571429"/>
+<path d="M25.3851 27.1379L25.2445 27.0549L14.6234 20.7473L19.3998 18.6057L30.7816 24.8576V33.1271L25.3851 35.6564V27.1379Z" fill="white" stroke="black" stroke-width="0.571429"/>
+</g>
+<defs>
+<clipPath id="clip0_244_14011">
+<rect width="40" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,25 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2453_59530)">
+<circle cx="12.3919" cy="12.9993" r="10.8235" fill="#4E85B8"/>
+<path d="M22.7646 23.1117L37.647 29.6861L22.7646 36.8143L7.8823 29.6861L22.7646 23.1117Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22.7646 23.9691L9.75806 29.7149L22.7646 35.9447L35.7712 29.7149L22.7646 23.9691ZM22.7646 23.1117L7.8823 29.6861L22.7646 36.8143L37.647 29.6861L22.7646 23.1117Z" fill="black"/>
+<path d="M22.7646 17.6996L37.647 24.274L22.7646 31.4022L7.8823 24.274L22.7646 17.6996Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22.7646 18.557L9.75806 24.3028L22.7646 30.5326L35.7712 24.3028L22.7646 18.557ZM22.7646 17.6996L7.8823 24.274L22.7646 31.4022L37.647 24.274L22.7646 17.6996Z" fill="black"/>
+<path d="M22.7646 12.2884L37.647 18.8628L22.7646 25.9911L7.8823 18.8628L22.7646 12.2884Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22.7646 13.1459L9.75806 18.8916L22.7646 25.1214L35.7712 18.8916L22.7646 13.1459ZM22.7646 12.2884L7.8823 18.8628L22.7646 25.9911L37.647 18.8628L22.7646 12.2884Z" fill="black"/>
+<path d="M22.7646 6.87631L37.647 13.4507L22.7646 20.579L7.8823 13.4507L22.7646 6.87631Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22.7646 7.73375L9.75806 13.4795L22.7646 19.7093L35.7712 13.4795L22.7646 7.73375ZM22.7646 6.87631L7.8823 13.4507L22.7646 20.579L37.647 13.4507L22.7646 6.87631Z" fill="white"/>
+<mask id="mask0_2453_59530" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="18" y="11" width="9" height="5">
+<path d="M22.798 15.0036L19.4766 13.5231L22.798 12.1227L26.1699 13.5224L22.798 15.0036Z" fill="white" stroke="white" stroke-width="0.614066"/>
+</mask>
+<g mask="url(#mask0_2453_59530)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M26.2679 12.4338L19.5027 15.1446L19.2109 14.4166L25.9762 11.7057L26.2679 12.4338Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M25.5455 15.3928L20.2708 12.6578L20.6318 11.9615L25.9066 14.6965L25.5455 15.3928Z" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_2453_59530">
+<rect width="40" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>

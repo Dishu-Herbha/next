@@ -1,0 +1,25 @@
+services:
+  nextjs:
+    image: ${DOCKER_IMAGE}
+    #image: customer-dashboard-dev
+    #build:
+      #context: .
+      #dockerfile: ./Dockerfile
+      #target: builder
+    container_name: Dev_customer_dashboard_web
+    #volumes:
+      #- .:/app
+      #- /app/node_modules
+    ports:
+      - "8003:3000"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+      - NEXT_TELEMETRY_DISABLED=1
+
+    networks:
+      docker_network: null
+networks:
+  docker_network:
+    external: true

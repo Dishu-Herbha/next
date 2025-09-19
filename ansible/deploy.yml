@@ -1,0 +1,42 @@
+- name: Deploy Docker Container
+  hosts: customer-dashboard
+  become: true
+  vars:
+    docker_image: "{{ docker_image }}"
+    working_dir: "{{ working_dir }}"
+    project_name: "{{ project_name }}"
+#    env_file: "{{ env_file }}"
+    compose_file: "{{ compose_file }}"
+    aws_region: "ap-south-1"
+
+  tasks:
+
+    - name: Login to AWS ECR
+      ansible.builtin.shell: |
+        aws ecr get-login-password --region {{ aws_region }} | \
+        docker login --username AWS --password-stdin {{ docker_image.split('/')[0] }}
+      register: ecr_login
+      changed_when: false
+
+    - name: Pull Docker image from ECR
+      ansible.builtin.shell: |
+        docker pull {{ docker_image }}
+      register: pull_result
+      ignore_errors: true
+
+    - name: Remove existing conflicting container
+      ansible.builtin.shell: |
+        export DOCKER_IMAGE={{ docker_image }}
+        docker compose -p {{ project_name }}  -f {{ compose_file }} down
+      args:
+        chdir: "{{ working_dir }}"
+      ignore_errors: true
+
+    - name: Start containers via Docker Compose
+      ansible.builtin.shell: |
+        export DOCKER_IMAGE={{ docker_image }}
+        docker compose -p {{ project_name }} -f {{ compose_file }}  up -d
+      args:
+        chdir: "{{ working_dir }}"
+      register: start_result
+      ignore_errors: true
